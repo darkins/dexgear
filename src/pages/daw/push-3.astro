@@ -8,9 +8,9 @@ const gettingStarted = [
     videoId: 'ZwuQ9kuMRII',
   },
   {
-    title: 'Switching from Standalone to Control Mode',
-    description: 'Use Push to control Live on your computer and take your tracks further.',
-    videoId: 'qfXLTC1aNGE',
+    title: 'ALL of the PUSH 3 Controls in ONE Video',
+    description: 'A walkthrough of the controls on Ableton Push 3 and what each one does.',
+    videoId: 'aQzXLUYOftE',
   },
   {
     title: 'Authorizing and Updating',
@@ -206,6 +206,16 @@ const sections = [
               grid-template-columns: repeat(1, minmax(0, 1fr));
             }
 
+            .push-3-video-card {
+              background: #fff;
+              border-color: #e5e7eb;
+            }
+
+            [data-theme="dark"] .push-3-video-card {
+              background: var(--surface-soft);
+              border-color: var(--border-soft);
+            }
+
             @media (min-width: 768px) {
               .push-3-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -219,7 +229,7 @@ const sections = [
             }
           </style>
           {section.items.map((item) => (
-            <article class="rounded-lg border border-neutral-800 bg-neutral-900/60 overflow-hidden">
+            <article class="push-3-video-card rounded-lg border overflow-hidden">
               <div class="aspect-video">
                 <iframe
                   class="h-full w-full"
